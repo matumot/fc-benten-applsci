@@ -6,6 +6,11 @@
 
 This repository accompanies the MDPI Applied Sciences Review Paper:
 **"FC-BENTEN: Synchrotron X-ray Experimental Database for Polymer-Electrolyte Fuel-Cell Material Analysis"**
+*Appl. Sci.* **2025**, *15*(7), 3931. https://doi.org/10.3390/app15073931
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.15107540
+
+The data cover polymer electrolyte fuel cell (PEFC) materials, mainly Pt/C catalysts, measured by XAFS, HAXPES, XRD, PDF (pair distribution function), and SAXS, together with cyclic voltammetry (CV).
 
 It includes experimental data, scripts, and visual outputs for the figures presented in the paper. The repository aims to support reproducibility and transparency by providing access to data and tools used in the study.
 
