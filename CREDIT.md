@@ -19,7 +19,7 @@ If you use the data or figures from this repository, please cite the original au
 
 > Authors: Takahiro Matsumoto et al.
 > Title: FC-BENTEN: Synchrotron X-ray Experimental Database for Polymer-Electrolyte Fuel-Cell Material Analysis
-> Repository: [Zenodo Repository Link]
+> Repository: https://doi.org/10.5281/zenodo.15107540
 > License: CC-BY 4.0
 
 ------
